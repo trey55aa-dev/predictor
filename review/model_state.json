@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:53:18.165901",
+  "generated_at": "2026-12-01T22:43:59.579706",
   "season": 2026,
   "rolling_performance": {
     "graded_predictions": 3655,
@@ -284,7 +284,7 @@
         }
       ],
       "narrative": "CAR beat TB: CAR won turnover margin, and rushing yards, despite losing passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:08.666563",
+      "computed_at": "2026-12-01T22:43:45.820108",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -489,7 +489,7 @@
         }
       ],
       "narrative": "HOU beat BAL: HOU won passing yards, and 3rd down conversion rate, despite losing rushing yards.",
-      "computed_at": "2026-12-01T11:53:09.009760",
+      "computed_at": "2026-12-01T22:43:46.324240",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -694,7 +694,7 @@
         }
       ],
       "narrative": "LV beat CLE: LV won rushing yards, despite losing passing yards.",
-      "computed_at": "2026-12-01T11:53:09.349990",
+      "computed_at": "2026-12-01T22:43:46.823837",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -899,7 +899,7 @@
         }
       ],
       "narrative": "NE beat LAC: NE won turnover margin, rushing yards, passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:09.729624",
+      "computed_at": "2026-12-01T22:43:47.379573",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -1104,7 +1104,7 @@
         }
       ],
       "narrative": "CIN beat NO: CIN won turnover margin, rushing yards, and 3rd down conversion rate, despite losing passing yards.",
-      "computed_at": "2026-12-01T11:53:10.073802",
+      "computed_at": "2026-12-01T22:43:47.880163",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -1309,7 +1309,7 @@
         }
       ],
       "narrative": "NYG beat IND: NYG won passing yards, despite losing rushing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:10.415999",
+      "computed_at": "2026-12-01T22:43:48.380617",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -1432,11 +1432,11 @@
       "home_offense": {
         "epa_per_dropback": -0.24768154925753796,
         "epa_per_rush": -0.17067476266376044,
-        "epa_per_target": -0.12432925669223935,
+        "epa_per_target": -0.12432925669223938,
         "cpoe": 0.6604999303817749,
         "pressure_rate_allowed": null,
         "epa_per_play": -0.22242422536423798,
-        "total_epa": -14.902423099403945,
+        "total_epa": -14.902423099403943,
         "success_rate": 0.3283582089552239,
         "pass_yards": 218.0,
         "pass_touchdowns": 1,
@@ -1514,7 +1514,7 @@
         }
       ],
       "narrative": "NYJ beat MIA: NYJ won turnover margin, passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:10.758188",
+      "computed_at": "2026-12-01T22:43:48.886270",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -1635,13 +1635,13 @@
         "red_zone_td_rate_allowed": 0.5
       },
       "home_offense": {
-        "epa_per_dropback": 0.014251858621504477,
+        "epa_per_dropback": 0.014251858621504429,
         "epa_per_rush": -0.11953967543634764,
-        "epa_per_target": 0.053359725920842004,
+        "epa_per_target": 0.053359725920842,
         "cpoe": -15.573962586266655,
         "pressure_rate_allowed": null,
-        "epa_per_play": -0.029701521290610374,
-        "total_epa": -1.8414943200178433,
+        "epa_per_play": -0.029701521290610405,
+        "total_epa": -1.841494320017845,
         "success_rate": 0.4032258064516129,
         "pass_yards": 225.0,
         "pass_touchdowns": 2,
@@ -1652,13 +1652,13 @@
         "scramble_rate": 0.02702702702702703
       },
       "away_offense": {
-        "epa_per_dropback": -0.08021921052499612,
+        "epa_per_dropback": -0.08021921052499607,
         "epa_per_rush": -0.06417811679735821,
-        "epa_per_target": 0.4547962360781783,
+        "epa_per_target": 0.45479623607817815,
         "cpoe": 8.067712560296059,
         "pressure_rate_allowed": null,
-        "epa_per_play": -0.07011380356733801,
-        "total_epa": -4.2769420176076185,
+        "epa_per_play": -0.07011380356733798,
+        "total_epa": -4.276942017607617,
         "success_rate": 0.39344262295081966,
         "pass_yards": 211.0,
         "pass_touchdowns": 2,
@@ -1719,7 +1719,7 @@
         }
       ],
       "narrative": "SF beat SEA: SF won turnover margin, and passing yards, despite losing rushing yards.",
-      "computed_at": "2026-12-01T11:53:11.100453",
+      "computed_at": "2026-12-01T22:43:49.387171",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -1840,8 +1840,8 @@
         "red_zone_td_rate_allowed": 0.8
       },
       "home_offense": {
-        "epa_per_dropback": 0.18789851931015367,
-        "epa_per_rush": 0.0208895652645638,
+        "epa_per_dropback": 0.18789851931015364,
+        "epa_per_rush": 0.02088956526456381,
         "epa_per_target": 0.25735419568420287,
         "cpoe": 13.292421797911325,
         "pressure_rate_allowed": null,
@@ -1857,13 +1857,13 @@
         "scramble_rate": 0.030303030303030304
       },
       "away_offense": {
-        "epa_per_dropback": -0.05937732477844097,
-        "epa_per_rush": -0.1596721816517854,
-        "epa_per_target": 0.11387273703428637,
+        "epa_per_dropback": -0.05937732477844093,
+        "epa_per_rush": -0.15967218165178537,
+        "epa_per_target": 0.11387273703428642,
         "cpoe": 6.5772156204496115,
         "pressure_rate_allowed": null,
-        "epa_per_play": -0.02083250493648106,
-        "total_epa": -1.416610335680712,
+        "epa_per_play": -0.02083250493648104,
+        "total_epa": -1.4166103356807107,
         "success_rate": 0.47058823529411764,
         "pass_yards": 253.0,
         "pass_touchdowns": 1,
@@ -1924,7 +1924,7 @@
         }
       ],
       "narrative": "JAX beat TEN: JAX won passing yards, despite losing rushing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:11.443540",
+      "computed_at": "2026-12-01T22:43:49.888109",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -2063,12 +2063,12 @@
       },
       "away_offense": {
         "epa_per_dropback": -0.11194975137081851,
-        "epa_per_rush": -0.09525180126999179,
+        "epa_per_rush": -0.0952518012699918,
         "epa_per_target": -0.07786429583543023,
         "cpoe": -3.1613123416900635,
         "pressure_rate_allowed": null,
-        "epa_per_play": -0.05524539066515487,
-        "total_epa": -3.1489872679138275,
+        "epa_per_play": -0.055245390665154874,
+        "total_epa": -3.148987267913828,
         "success_rate": 0.40350877192982454,
         "pass_yards": 160.0,
         "pass_touchdowns": 0,
@@ -2129,7 +2129,7 @@
         }
       ],
       "narrative": "WAS beat ARI: WAS won turnover margin, and 3rd down conversion rate, despite losing rushing yards, and passing yards.",
-      "computed_at": "2026-12-01T11:53:11.786033",
+      "computed_at": "2026-12-01T22:43:50.389171",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -2334,7 +2334,7 @@
         }
       ],
       "narrative": "MIN beat ATL: MIN won turnover margin, and passing yards, despite losing rushing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:12.126569",
+      "computed_at": "2026-12-01T22:43:50.889696",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -2539,7 +2539,7 @@
         }
       ],
       "narrative": "PIT beat DEN: PIT won turnover margin, rushing yards, and 3rd down conversion rate, despite losing passing yards.",
-      "computed_at": "2026-12-01T11:53:12.467183",
+      "computed_at": "2026-12-01T22:43:51.390112",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -2744,7 +2744,7 @@
         }
       ],
       "narrative": "CHI beat DET: CHI won passing yards, and 3rd down conversion rate, despite losing rushing yards.",
-      "computed_at": "2026-12-01T11:53:12.809880",
+      "computed_at": "2026-12-01T22:43:51.890333",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -2949,7 +2949,7 @@
         }
       ],
       "narrative": "BUF beat KC: BUF won rushing yards, and 3rd down conversion rate, despite losing turnover margin, and passing yards.",
-      "computed_at": "2026-12-01T11:53:13.197664",
+      "computed_at": "2026-12-01T22:43:52.389535",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -3070,13 +3070,13 @@
         "red_zone_td_rate_allowed": 1.0
       },
       "home_offense": {
-        "epa_per_dropback": 0.3549941797333804,
+        "epa_per_dropback": 0.35499417973338043,
         "epa_per_rush": -0.04243273371004056,
-        "epa_per_target": 0.5421571327944642,
+        "epa_per_target": 0.5421571327944643,
         "cpoe": 7.550936830895288,
         "pressure_rate_allowed": null,
-        "epa_per_play": 0.16853983892368493,
-        "total_epa": 11.460709046810575,
+        "epa_per_play": 0.16853983892368496,
+        "total_epa": 11.460709046810576,
         "success_rate": 0.4411764705882353,
         "pass_yards": 291.0,
         "pass_touchdowns": 2,
@@ -3092,8 +3092,8 @@
         "epa_per_target": 0.45466676182966814,
         "cpoe": 12.096371551354727,
         "pressure_rate_allowed": null,
-        "epa_per_play": 0.09439988152255835,
-        "total_epa": 5.191993483740709,
+        "epa_per_play": 0.09439988152255832,
+        "total_epa": 5.191993483740708,
         "success_rate": 0.43636363636363634,
         "pass_yards": 331.0,
         "pass_touchdowns": 3,
@@ -3154,7 +3154,7 @@
         }
       ],
       "narrative": "PHI beat DAL: PHI won passing yards, despite losing rushing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:13.539186",
+      "computed_at": "2026-12-01T22:43:52.891397",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -3359,7 +3359,7 @@
         }
       ],
       "narrative": "LA beat GB: LA won turnover margin, rushing yards, and 3rd down conversion rate, despite losing passing yards.",
-      "computed_at": "2026-12-01T11:53:13.881258",
+      "computed_at": "2026-12-01T22:43:53.392077",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -3564,7 +3564,7 @@
         }
       ],
       "narrative": "WAS beat CIN: WAS won rushing yards, despite losing passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:14.232540",
+      "computed_at": "2026-12-01T22:43:53.894555",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -3685,9 +3685,9 @@
         "red_zone_td_rate_allowed": 0.0
       },
       "home_offense": {
-        "epa_per_dropback": -0.2090618138517174,
+        "epa_per_dropback": -0.20906181385171743,
         "epa_per_rush": -0.08681045961848487,
-        "epa_per_target": -0.07981874065085935,
+        "epa_per_target": -0.07981874065085938,
         "cpoe": -13.331027825673422,
         "pressure_rate_allowed": null,
         "epa_per_play": -0.14793613673510117,
@@ -3702,13 +3702,13 @@
         "scramble_rate": 0.0
       },
       "away_offense": {
-        "epa_per_dropback": -0.1507077093820214,
-        "epa_per_rush": -0.12994131254508917,
-        "epa_per_target": -0.012149137474390488,
+        "epa_per_dropback": -0.15070770938202135,
+        "epa_per_rush": -0.12994131254508923,
+        "epa_per_target": -0.012149137474390441,
         "cpoe": 2.158557017182195,
         "pressure_rate_allowed": null,
-        "epa_per_play": -0.12826154292017372,
-        "total_epa": -8.850046461491987,
+        "epa_per_play": -0.1282615429201737,
+        "total_epa": -8.850046461491985,
         "success_rate": 0.34782608695652173,
         "pass_yards": 227.0,
         "pass_touchdowns": 1,
@@ -3769,7 +3769,7 @@
         }
       ],
       "narrative": "PHI beat PIT: PHI won rushing yards, and 3rd down conversion rate, despite losing passing yards.",
-      "computed_at": "2026-12-01T11:53:14.614074",
+      "computed_at": "2026-12-01T22:43:54.395453",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -3974,7 +3974,7 @@
         }
       ],
       "narrative": "CAR beat BAL: CAR won turnover margin, despite losing rushing yards, passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:14.955883",
+      "computed_at": "2026-12-01T22:43:54.895578",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -4179,7 +4179,7 @@
         }
       ],
       "narrative": "NYG beat JAX: NYG won turnover margin, and rushing yards, despite losing passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:15.300098",
+      "computed_at": "2026-12-01T22:43:55.396682",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -4384,7 +4384,7 @@
         }
       ],
       "narrative": "DEN beat LV: DEN won 3rd down conversion rate, despite losing rushing yards, and passing yards.",
-      "computed_at": "2026-12-01T11:53:15.645171",
+      "computed_at": "2026-12-01T22:43:55.895990",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -4589,7 +4589,7 @@
         }
       ],
       "narrative": "SF beat MIN: SF won turnover margin, and rushing yards, despite losing passing yards.",
-      "computed_at": "2026-12-01T11:53:15.988494",
+      "computed_at": "2026-12-01T22:43:56.397036",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -4794,7 +4794,7 @@
         }
       ],
       "narrative": "BUF beat MIA: BUF won passing yards, and 3rd down conversion rate, despite losing turnover margin, and rushing yards.",
-      "computed_at": "2026-12-01T11:53:16.333362",
+      "computed_at": "2026-12-01T22:43:56.898231",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -4999,7 +4999,7 @@
         }
       ],
       "narrative": "CHI beat NO: CHI won rushing yards, despite losing passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:16.678076",
+      "computed_at": "2026-12-01T22:43:57.398447",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -5204,7 +5204,7 @@
         }
       ],
       "narrative": "NYJ beat LAC: NYJ won rushing yards, passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:17.020247",
+      "computed_at": "2026-12-01T22:43:57.902297",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -5409,7 +5409,7 @@
         }
       ],
       "narrative": "KC beat ARI: KC won rushing yards, passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:17.362579",
+      "computed_at": "2026-12-01T22:43:58.404052",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -5532,7 +5532,7 @@
       "home_offense": {
         "epa_per_dropback": 0.30597795956857415,
         "epa_per_rush": 0.2267708510009031,
-        "epa_per_target": 0.3473210057274268,
+        "epa_per_target": 0.34732100572742686,
         "cpoe": 0.6521890205996377,
         "pressure_rate_allowed": null,
         "epa_per_play": 0.2874753216659091,
@@ -5548,12 +5548,12 @@
       },
       "away_offense": {
         "epa_per_dropback": 0.16507950723855877,
-        "epa_per_rush": -0.08971056655587376,
+        "epa_per_rush": -0.08971056655587371,
         "epa_per_target": 0.39288747147757797,
         "cpoe": -7.0261181362213625,
         "pressure_rate_allowed": null,
-        "epa_per_play": 0.06547907061666251,
-        "total_epa": 4.190660519466401,
+        "epa_per_play": 0.06547907061666253,
+        "total_epa": 4.190660519466402,
         "success_rate": 0.46875,
         "pass_yards": 187.0,
         "pass_touchdowns": 2,
@@ -5614,7 +5614,7 @@
         }
       ],
       "narrative": "DET beat TB: DET won passing yards, and 3rd down conversion rate, despite losing rushing yards.",
-      "computed_at": "2026-12-01T11:53:17.708625",
+      "computed_at": "2026-12-01T22:43:58.906022",
       "home_injuries": [],
       "away_injuries": []
     },
@@ -5819,7 +5819,7 @@
         }
       ],
       "narrative": "DAL beat TEN: DAL won turnover margin, rushing yards, passing yards, and 3rd down conversion rate.",
-      "computed_at": "2026-12-01T11:53:18.052156",
+      "computed_at": "2026-12-01T22:43:59.405879",
       "home_injuries": [],
       "away_injuries": []
     }
