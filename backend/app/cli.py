@@ -337,15 +337,25 @@ def is_game_day_cmd() -> None:
     eve once the season is under way), exits 1 only on a genuine off-day
     within an active season (3x/day, skips the late run). Reads whatever
     schedule data is already in the DB -- doesn't re-ingest, so it's fast
-    and makes no network calls."""
-    db = SessionLocal()
+    and makes no network calls.
+
+    Exits 2 if the check itself couldn't complete (e.g. the database is
+    unreachable) -- that must stay distinguishable from exit 1, or a caller
+    doing `if is-game-day; then dense else quiet` treats a crash as a quiet
+    day and silently skips the late run instead of surfacing the failure."""
+    db = None
     try:
+        db = SessionLocal()
         season = current_season()
         dense = should_run_dense_cadence(db, season)
-        typer.echo("dense" if dense else "quiet")
-        raise typer.Exit(code=0 if dense else 1)
+    except Exception as exc:
+        typer.echo(f"is-game-day check failed: {exc}", err=True)
+        raise typer.Exit(code=2) from exc
     finally:
-        db.close()
+        if db is not None:
+            db.close()
+    typer.echo("dense" if dense else "quiet")
+    raise typer.Exit(code=0 if dense else 1)
 
 
 @app.command(name="run-routine")

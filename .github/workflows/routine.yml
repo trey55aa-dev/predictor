@@ -54,11 +54,22 @@ jobs:
         run: |
           HOUR_UTC="$(date -u +%H)"
           if [ "$HOUR_UTC" = "03" ]; then
-            if uv run python -m app.cli is-game-day; then
+            # is-game-day exits 0 (dense) / 1 (quiet) / 2 (the check itself
+            # crashed, e.g. the database is unreachable). Treating 2 the
+            # same as 1 would silently report a quiet day for what's
+            # actually an outage -- fail the step instead so it shows up.
+            set +e
+            uv run python -m app.cli is-game-day
+            GATE_EXIT=$?
+            set -e
+            if [ "$GATE_EXIT" -eq 0 ]; then
               echo "run=true" >> "$GITHUB_OUTPUT"
-            else
+            elif [ "$GATE_EXIT" -eq 1 ]; then
               echo "run=false" >> "$GITHUB_OUTPUT"
               echo "Quiet day -- skipping the late-night slot."
+            else
+              echo "is-game-day check failed (exit $GATE_EXIT) -- not a quiet day, failing this step." >&2
+              exit "$GATE_EXIT"
             fi
           else
             echo "run=true" >> "$GITHUB_OUTPUT"

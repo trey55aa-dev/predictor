@@ -38,11 +38,21 @@ cd "$BACKEND_DIR" || exit 1
 # done varies with what's happening.
 CURRENT_HOUR="$(date '+%H')"
 if [ "$CURRENT_HOUR" = "23" ]; then
-  if ! uv run python -m app.cli is-game-day > /dev/null 2>&1; then
+  uv run python -m app.cli is-game-day > /dev/null 2>&1
+  GATE_EXIT=$?
+  # Exit 1 is a genuine quiet day; exit 2 means the gate check itself
+  # crashed (e.g. the database is unreachable) -- that must not be
+  # swallowed as a quiet day, same reasoning as the PIPELINE_EXIT check
+  # below for run-routine itself.
+  if [ "$GATE_EXIT" -eq 1 ]; then
     {
       echo "===== $(date '+%Y-%m-%d %H:%M:%S %Z') — routine run skipped (quiet day, late-night slot only runs near a game) ====="
     } >> "$RUN_LOG" 2>&1
     exit 0
+  elif [ "$GATE_EXIT" -ne 0 ]; then
+    {
+      echo "===== $(date '+%Y-%m-%d %H:%M:%S %Z') — is-game-day check failed (exit $GATE_EXIT), not a quiet day -- continuing so the failure surfaces below ====="
+    } >> "$RUN_LOG" 2>&1
   fi
 fi
 
